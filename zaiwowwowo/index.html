@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wow窝窝_都市共享办公社区_wow窝窝会员权益</title>
+<meta name="description" content="wow窝窝是面向都市年轻人的共享办公与轻生活方式社区，提供灵活工位、会员权益、活动沙龙与成长社群，打造高效舒适的日常空间。">
+<meta name="keywords" content="wow窝窝,共享办公,会员权益,都市社区,灵活工位">
+<meta name="theme-color" content="#1f4d4a">
+<link rel="canonical" href="https://www.wow-wo.com/">
+<meta property="og:title" content="wow窝窝_都市共享办公社区_wow窝窝会员权益">
+<meta property="og:description" content="wow窝窝是面向都市年轻人的共享办公与轻生活方式社区，提供灵活工位、会员权益、活动沙龙与成长社群，打造高效舒适的日常空间。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "wow窝窝",
+  "url": "https://www.wow-wo.com/",
+  "logo": "https://www.wow-wo.com/logo.svg",
+  "description": "wow窝窝是面向都市年轻人的共享办公与轻生活方式社区，提供灵活工位、会员权益、活动沙龙与成长社群。",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN",
+    "streetAddress": "徐汇区龙腾大道 288 号 A 座 12 层"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-21-6000-8888",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": ["https://weibo.com/wowwo", "https://www.xiaohongshu.com/wowwo"]
+}
+</script>
+<style>
+:root{
+  --ink:#12211f;
+  --ink-2:#3b4b48;
+  --muted:#6d7d79;
+  --brand:#1f6f68;
+  --brand-2:#2ea896;
+  --brand-3:#d7efe9;
+  --accent:#e8763a;
+  --accent-2:#ffc46b;
+  --surface:#ffffff;
+  --surface-2:#f2f7f5;
+  --line:#dfe9e6;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(18,33,31,.08);
+  --shadow-lg:0 24px 60px rgba(18,33,31,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--accent-2) 120%);
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800;flex:0 0 auto;
+  box-shadow:0 6px 16px rgba(31,111,104,.28);
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.25s;
+}
+.site-nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--accent);color:#fff;border:0;cursor:pointer;
+  padding:.55rem 1.05rem;border-radius:999px;font-weight:700;font-size:.9rem;
+  transition:.25s;white-space:nowrap;
+}
+.nav-cta:hover{background:#d5642c;transform:translateY(-1px)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;position:relative;
+}
+.nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{
+  position:absolute;left:50%;transform:translateX(-50%);
+  width:20px;height:2px;background:var(--ink);border-radius:2px;content:"";
+  transition:.25s;
+}
+.nav-toggle span{top:21px}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:translateX(-50%) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:translateX(-50%) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 88% -10%,rgba(46,168,150,.28),transparent 62%),
+    radial-gradient(700px 420px at 4% 108%,rgba(232,118,58,.22),transparent 60%),
+    linear-gradient(150deg,#f4faf8 0%,#e8f4f0 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.34rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.05rem);line-height:1.24;margin:.9rem 0 .9rem;
+  letter-spacing:-.01em;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+  background:linear-gradient(90deg,rgba(255,196,107,.85),rgba(46,168,150,.35));
+  border-radius:4px;z-index:-1;
+}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.09rem);color:var(--ink-2);max-width:34em;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 12px 26px rgba(31,111,104,.26)}
+.btn-primary:hover{background:#17564f;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media .photo{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;transform:rotate(-1.2deg);
+}
+.hero-media .float-card{
+  position:absolute;bottom:-18px;left:-10px;background:#fff;border-radius:16px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-lg);display:flex;gap:.6rem;align-items:center;
+  font-size:.84rem;font-weight:700;color:var(--ink);border:1px solid var(--line);
+}
+.float-card .dot{width:9px;height:9px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(46,168,150,.2)}
+
+/* ---------- section common ---------- */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section.alt{background:var(--surface-2)}
+.section-head{max-width:44rem;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.32;margin:0 0 .7rem;font-weight:800}
+.section h3{font-size:1.06rem;margin:0 0 .45rem;font-weight:800}
+.section .desc{color:var(--ink-2);margin:0;font-size:.97rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+/* ---------- cards ---------- */
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-3);color:var(--brand);font-size:1.25rem;margin-bottom:.9rem;font-weight:800;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card .meta{margin-top:.9rem;font-size:.8rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  display:inline-block;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-3);color:var(--brand);font-size:.76rem;font-weight:700;
+}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1;min-width:210px;
+}
+.search-box input{
+  border:0;outline:0;flex:1;font-size:.92rem;font-family:inherit;color:var(--ink);
+  background:transparent;min-width:0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.83rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:#17564f}
+.result-count{font-size:.84rem;color:var(--muted);margin:0 0 1rem}
+.empty{
+  display:none;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+.empty.show{display:block}
+
+/* ---------- benefits ---------- */
+.benefit{
+  display:flex;gap:.9rem;align-items:flex-start;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:.3s;
+}
+.benefit:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.benefit .num{
+  flex:0 0 38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.92rem;
+}
+.benefit h3{margin:0 0 .3rem;font-size:.99rem}
+.benefit p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- space showcase ---------- */
+.space-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.space-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.space-card figure{margin:0;position:relative;overflow:hidden}
+.space-card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.space-card:hover figure img{transform:scale(1.06)}
+.space-card .badge-line{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,33,31,.72);color:#fff;
+  padding:.22rem .7rem;border-radius:999px;font-size:.76rem;font-weight:700;backdrop-filter:blur(4px);
+}
+.space-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.space-body p{margin:0;font-size:.91rem;color:var(--ink-2)}
+.space-body .price{font-weight:800;color:var(--accent);font-size:.98rem}
+
+/* ---------- engagement (articles) ---------- */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;transition:.3s}
+.article-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-5px);border-color:var(--brand-2)}
+.article-card p{font-size:.93rem;color:var(--ink-2);margin:.4rem 0 .9rem}
+.actions{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;font-weight:700;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--brand-3);border-color:var(--brand-2);color:var(--brand)}
+.act.saved{background:#fff3e6;border-color:var(--accent-2);color:#c25a1d}
+
+/* ---------- faq ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{background:var(--surface-2);color:var(--brand)}
+.faq-q .plus{
+  flex:0 0 26px;height:26px;border-radius:8px;background:var(--brand-3);color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;transition:transform .25s;font-weight:800;
+}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{padding:0 0 1.1rem;margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* ---------- newsletter / cta ---------- */
+.cta-band{
+  background:linear-gradient(130deg,var(--brand) 0%,#17564f 55%,#1c3f3b 100%);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,196,107,.4),transparent 70%);
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem;position:relative}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;font-size:.95rem;position:relative}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;position:relative}
+.form-row input{
+  flex:1;min-width:190px;border:0;border-radius:999px;padding:.8rem 1.1rem;
+  font-size:.94rem;font-family:inherit;outline:0;
+}
+.form-row button{
+  border:0;background:var(--accent-2);color:#3b2a12;font-weight:800;
+  border-radius:999px;padding:.8rem 1.4rem;cursor:pointer;font-size:.94rem;font-family:inherit;
+  transition:.25s;
+}
+.form-row button:hover{background:#ffd68a;transform:translateY(-2px)}
+.form-msg{font-size:.85rem;color:#ffe6b3;margin-top:.6rem;min-height:1.2em;position:relative}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0f201e;color:#c7d6d3;padding:3rem 0 1.6rem;margin-top:auto}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c7d6d3;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-brand .logo{color:#fff}
+.footer-brand p{font-size:.88rem;color:#9fb2ae;margin:.8rem 0 0;max-width:26em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8ea3a0;
+}
+
+/* ---------- toast / modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,150%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.87rem;font-weight:700;z-index:90;box-shadow:var(--shadow-lg);
+  transition:transform .35s ease,opacity .35s;opacity:0;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,24,.55);z-index:95;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .5rem;font-size:1.12rem}
+.modal p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.modal-close{
+  border:0;background:var(--brand-3);color:var(--brand);font-weight:800;
+  border-radius:999px;padding:.55rem 1.2rem;cursor:pointer;font-family:inherit;
+}
+.modal-close:hover{background:#c3e7df}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:60;
+  box-shadow:0 10px 24px rgba(31,111,104,.35);opacity:0;transform:translateY(12px);
+  transition:.3s;pointer-events:none;
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:#17564f}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-media{max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1.25rem 1.1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.7rem .9rem;border-radius:12px}
+  .nav-cta{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.28rem}
+  .hero-media .float-card{left:0;bottom:-14px;font-size:.78rem}
+  .section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="wow窝窝 首页">
+      <span class="logo-mark" aria-hidden="true">窝</span>
+      <span>wow窝窝</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#spaces" class="nav-link">空间</a></li>
+        <li><a href="#benefits" class="nav-link">会员权益</a></li>
+        <li><a href="#community" class="nav-link">社区活动</a></li>
+        <li><a href="#stories" class="nav-link">会员故事</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+        <li><a href="#join" class="nav-link">加入我们</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" id="openJoin" type="button">预约参观</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><span class="dot" aria-hidden="true"></span>都市轻生活社区 · 2026 全新开放</span>
+        <h1>在 wow窝窝，把高效的工作与松弛的日常放在同一个屋檐下</h1>
+        <p class="lead">wow窝窝是一处为都市年轻人准备的共享办公与轻生活方式社区。这里有安静专注的独立工位、随时能约的会议舱、面向会员开放的沙龙与课程，也有可以喘口气的阳台与咖啡角。你只需要带上电脑和好奇心，剩下的交给 wow窝窝。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spaces">查看空间与工位</a>
+          <a class="btn btn-ghost" href="#benefits">了解会员权益</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>城市社区站点</span></div>
+          <div><b>8600+</b><span>在籍会员</span></div>
+          <div><b>420+</b><span>年度社区活动</span></div>
+          <div><b>97%</b><span>续约满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="photo">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" width="900" height="620" alt="wow窝窝共享办公社区的采光工位区，会员在木质长桌旁专注工作" loading="eager">
+        </div>
+        <div class="float-card"><span class="dot" aria-hidden="true"></span>今日空位 34 个 · 可即时下单</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="spaces">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Spaces</span>
+        <h2>wow窝窝的空间，按你的节奏挑选</h2>
+        <p class="desc">从一天的自由工位到整层的团队办公室，wow窝窝提供多种尺度的工作空间。所有空间都配置高速网络、人体工学座椅与空气净化设备，并支持按月灵活调整。你可以先来体验一天，再决定要不要把这里当作长期据点。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="空间筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="hot" aria-pressed="false">热门工位</button>
+        <button class="chip" data-filter="team" aria-pressed="false">团队办公室</button>
+        <button class="chip" data-filter="meet" aria-pressed="false">会议与活动</button>
+        <div class="search-box">
+          <label class="skip" for="spaceSearch">搜索空间</label>
+          <input id="spaceSearch" type="search" placeholder="搜索空间关键词，如：滨江、安静、会议室" autocomplete="off">
+          <button type="button" id="spaceSearchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-count" id="spaceCount" aria-live="polite">共 6 个空间方案</p>
+
+      <div class="grid-3" id="spaceList">
+        <article class="space-card" data-cat="hot" data-key="滨江 自由工位 靠窗 安静">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=760&q=80" width="760" height="475" alt="wow窝窝滨江站的自由工位区域，靠窗长桌与落地窗采光充足" loading="lazy">
+            <span class="badge-line">热门工位</span>
+          </figure>
+          <div class="space-body">
+            <h3>滨江站 · 自由工位</h3>
+            <p>面向个人会员的开放式工位，靠近落地窗，自然光充足。周边是咖啡角与静音区，适合需要长时间专注的写作者与设计师。</p>
+            <div class="meta"><span class="tag">日租可约</span><span class="tag">月卡 8 折</span></div>
+            <p class="price">¥68 / 天起</p>
+          </div>
+        </article>
+
+        <article class="space-card" data-cat="hot" data-key="静音 深度工作 独立 转角">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=760&q=80" width="760" height="475" alt="wow窝窝静音区的独立工作位，配有人体工学椅与降噪隔板" loading="lazy">
+            <span class="badge-line">热门工位</span>
+          </figure>
+          <div class="space-body">
+            <h3>静音区 · 深度工位</h3>
+            <p>为需要深度思考的人设计的独立工位，配备降噪隔板与可调亮度台灯。区内禁止通话，进入前请在门口取用降噪耳塞。</p>
+            <div class="meta"><span class="tag">静音时段</span><span class="tag">站立桌</span></div>
+            <p class="price">¥98 / 天起</p>
+          </div>
+        </article>
+
+        <article class="space-card" data-cat="team" data-key="团队 六人 独立 玻璃 门禁">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=760&q=80" width="760" height="475" alt="wow窝窝团队办公室的玻璃隔断门，六人位长桌与白板墙" loading="lazy">
+            <span class="badge-line">团队办公室</span>
+          </figure>
+          <div class="space-body">
+            <h3>白鹭站 · 六人独立间</h3>
+            <p>适合初创团队的小型独立办公室，玻璃隔断采光通透，配白板墙与储物柜。支持门禁权限分配与来访登记。</p>
+            <div class="meta"><span class="tag">6 人位</span><span class="tag">按月计费</span></div>
+            <p class="price">¥12,800 / 月起</p>
+          </div>
+        </article>
+
+        <article class="space-card" data-cat="meet" data-key="会议 舱 投屏 直播 视频">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=760&q=80" width="760" height="475" alt="wow窝窝会议舱内部，圆桌与投屏设备，可容纳八人开会" loading="lazy">
+            <span class="badge-line">会议与活动</span>
+          </figure>
+          <div class="space-body">
+            <h3>会议舱 · 八人圆桌</h3>
+            <p>配备电视屏与视频会议设备，会员可按小时预约。适合客户沟通、项目评审与小型直播录制，隔音处理完成度高。</p>
+            <div class="meta"><span class="tag">按小时</span><span class="tag">会员价 7 折</span></div>
+            <p class="price">¥45 / 小时起</p>
+          </div>
+        </article>
+
+        <article class="space-card" data-cat="meet" data-key="活动 沙龙 分享 阶梯 露台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=760&q=80" width="760" height="475" alt="wow窝窝社区活动场地，阶梯座位与投影幕布，正在举办分享会" loading="lazy">
+            <span class="badge-line">会议与活动</span>
+          </figure>
+          <div class="space-body">
+            <h3>社区阶梯 · 活动场地</h3>
+            <p>可容纳六十人的阶梯式活动空间，每周都有会员共创的分享会、读书会与作品展。会员可申请作为分享者主理一场活动。</p>
+            <div class="meta"><span class="tag">60 人</span><span class="tag">可申报主办</span></div>
+            <p class="price">会员免费预约</p>
+          </div>
+        </article>
+
+        <article class="space-card" data-cat="hot" data-key="露台 咖啡 放松 户外 阳台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=760&q=80" width="760" height="475" alt="wow窝窝的户外露台区，绿植环绕，会员在咖啡桌旁休息交谈" loading="lazy">
+            <span class="badge-line">热门工位</span>
+          </figure>
+          <div class="space-body">
+            <h3>空中露台 · 咖啡角</h3>
+            <p>工作间隙的休息地带，绿植与水景环绕，提供手冲咖啡与小食。午后三点后是这里最舒服的时段，也是会员互相认识的起点。</p>
+            <div class="meta"><span class="tag">全天开放</span><span class="tag">会员专享</span></div>
+            <p class="price">随会员卡包含</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="spaceEmpty">没有找到匹配的空间方案。试试更换关键词，比如“会议”“团队”或“静音”。</div>
+    </div>
+  </section>
+
+  <section class="section alt" id="benefits">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Membership</span>
+        <h2>wow窝窝会员权益，一次加入长期受益</h2>
+        <p class="desc">wow窝窝的会员不只是租一张桌子。我们希望你在城市里拥有一个稳定的落脚点，也拥有持续学习与被看见的机会。会员权益按季度更新，以下为 2026 年冬季版本。</p>
+      </div>
+      <div class="grid-4">
+        <div class="benefit">
+          <span class="num">01</span>
+          <div>
+            <h3>全城通刷</h3>
+            <p>一张会员卡可在 wow窝窝 12 座城市的社区站点之间通用，出差时也能找到熟悉的工作节奏。</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <span class="num">02</span>
+          <div>
+            <h3>活动优先报名</h3>
+            <p>沙龙、工作坊与城市漫步活动对会员优先开放，部分活动仅限会员携友同行。</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <span class="num">03</span>
+          <div>
+            <h3>会议舱折扣</h3>
+            <p>会员预约会议舱享七折起，季度活跃会员可获赠额外小时数，用于临时客户接待。</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <span class="num">04</span>
+          <div>
+            <h3>成长档案</h3>
+            <p>记录你在 wow窝窝 参与的活动、分享的作品与协作项目，形成一份可追溯的成长档案。</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <span class="num">05</span>
+          <div>
+            <h3>咖啡与能量补给</h3>
+            <p>每个工作日提供两杯手冲咖啡或茶饮，午后还有当季小食，让长时间工作不至于太累。</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <span class="num">06</span>
+          <div>
+            <h3>合作商家福利</h3>
+            <p>与周边健身房、书店、洗衣房与轻食店合作，会员可享专属价格与优先预约。</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <span class="num">07</span>
+          <div>
+            <h3>伙伴转介回馈</h3>
+            <p>推荐朋友加入 wow窝窝，双方各得一个月会期延长或等值活动额度，长期有效。</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <span class="num">08</span>
+          <div>
+            <h3>专属管家</h3>
+            <p>每位季付以上会员拥有对接管家，协助处理工位调整、快递代收与临时接待等事务。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2>社区里正在发生的日常</h2>
+        <p class="desc">wow窝窝每周排布四到六场社区活动，由会员自发主理为主。这些活动不是单向输出，而是让做事的人彼此认识、彼此交换经验的地方。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">读</div>
+          <h3>周三晚读会</h3>
+          <p>每期共读一本与城市生活、设计或商业有关的书，读后每人用五分钟讲自己的理解。不设门槛，不要求读完，带着问题来也可以。</p>
+          <div class="meta"><span class="tag">每周三 19:30</span><span class="tag">滨江站</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">做</div>
+          <h3>手作修补工作坊</h3>
+          <p>从修补一件衬衫到给旧椅子换面，wow窝窝 提供工具与材料，让物品多用几年。参与者可以把自己的成果带走。</p>
+          <div class="meta"><span class="tag">每月两期</span><span class="tag">白鹭站</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">聊</div>
+          <h3>自由职业者夜话</h3>
+          <p>围绕报价、合同、客户沟通与时间管理展开的松散讨论。没有讲师，只有同行之间的经验交换与相互提醒。</p>
+          <div class="meta"><span class="tag">双周周五</span><span class="tag">静安站</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">走</div>
+          <h3>城市漫步计划</h3>
+          <p>由会员中熟悉街区的伙伴带路，用两小时走一段老街区，看看改造痕迹与商业生态的变化，结束后在 wow窝窝 复盘。</p>
+          <div class="meta"><span class="tag">周末上午</span><span class="tag">户外</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">展</div>
+          <h3>会员作品小型展</h3>
+          <p>每季度一次，在社区阶梯空间展出会员的摄影、插画、产品原型或手作。展期两周，欢迎邀请朋友来看。</p>
+          <div class="meta"><span class="tag">季度展</span><span class="tag">可申报</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">学</div>
+          <h3>工具短课</h3>
+          <p>四十分钟一节的工具课，覆盖排版、表格、剪辑、提案等实用技能。课上只讲能马上用起来的部分，不留作业。</p>
+          <div class="meta"><span class="tag">每两周</span><span class="tag">线上+线下</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Stories</span>
+        <h2>wow窝窝会员的真实一天</h2>
+        <p class="desc">我们把镜头对准在 wow窝窝 里工作与生活的人。他们从事不同职业，却共享同一种诉求：需要一个不被打扰、又不会太孤单的地方。</p>
+      </div>
+      <div class="grid-3" id="storyList">
+        <article class="article-card">
+          <h3>把工作室搬进 wow窝窝 的插画师</h3>
+          <p>林清在滨江站已经待了十一个月。她固定使用静音区靠窗的位置，上午画稿，下午到露台处理客户沟通。“在 wow窝窝 最大的好处是，我不会一天都不说话。”</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false" data-count="128">♡ 128</button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <h3>三人创业团队的第一间办公室</h3>
+          <p>周衍的团队从共享长桌起步，如今租下了白鹭站的六人独立间。他们的产品原型就诞生在社区活动上的一次闲聊。“客户来访时，wow窝窝 的会议舱直接解决了场地问题。”</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false" data-count="214">♡ 214</button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <h3>从会员到活动主理人</h3>
+          <p>苏觅最初只是来参加晚读会，如今每月主理一场“工具短课”。她说这里是少数不催促你交作业、但会让你想继续做点什么的地方。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false" data-count="176">♡ 176</button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <h3>远程工作的产品经理</h3>
+          <p>陈默的公司没有本地办公室，他把 wow窝窝 当作每天的通勤终点。视频会议在会议舱完成，深度工作时间在静音区，下班后常去露台坐一会儿再走。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false" data-count="96">♡ 96</button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <h3>带着孩子到来的自由译者</h3>
+          <p>wow窝窝 的亲子友好时段让阿桑可以在周末带孩子来写稿。社区里的会员会帮忙照看一会儿，她再也不用因为找人看孩子而放弃一整天的工作。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false" data-count="143">♡ 143</button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <h3>在会议室里完成第一场提案</h3>
+          <p>何野是独立摄影师，他把会议舱当作客户提案的地方。他说，能在安静的圆桌旁把方案讲完，是许多自由职业者难以获得的基本条件。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false" data-count="88">♡ 88</button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 wow窝窝 的常见问题</h2>
+        <p class="desc">以下是新会员最常问到的六个问题。若你的情况不在其中，可以直接在页面底部留言或预约参观时当面询问。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">wow窝窝 的会员类型有哪些？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前分为日卡、月卡与季卡三类。日卡适合临时需要一个安静工作位的人，月卡适合常驻的自由职业者，季卡可享全城通刷、会议舱折扣与专属管家等完整权益。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次来可以免费体验吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。每位新朋友可在任意 wow窝窝 站点预约一次半日体验，包含自由工位使用、咖啡角饮品与一张会议舱体验券。预约时说明你希望工作的区域类型即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会议舱如何预约？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会员可在小程序内实时查看各站点会议舱的空闲情况并直接预约，按小时计费，支持提前一小时临时预订。若会议延后，请在前台或线上续时，避免影响下一位使用者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">wow窝窝 支持哪些办公设备？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有站点提供千兆无线网络、多口充电位、高速打印与扫描、外接显示器借用服务。会议舱配备电视屏与摄像头，可直连视频会议。设备需求可提前联系管家准备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以申请自己主理一场活动吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎。会员可通过社区活动申报入口提交主题、人数与所需设备，审核通过后即可免费使用社区阶梯或小组空间。wow窝窝 会协助宣传与报名管理，活动内容由主理人自行决定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员卡可以暂停或转让吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>季卡及以上会员每年可申请一次最长三十天的会期冻结，冻结期间保留会员身份与档案。会员卡支持转让给他人，需双方在原站点完成一次信息核验与交接。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>来 wow窝窝 坐坐，看看是否合拍</h2>
+          <p>留下你的邮箱，我们会推送所在城市的站点开放日、空位情况与近期活动安排。每个月只发两封，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required>
+            <button type="submit">订阅社区通讯</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">窝</span>
+          <span>wow窝窝</span>
+        </a>
+        <p>wow窝窝是一群相信“日常值得被认真对待”的人共同经营的共享办公与轻生活方式社区，为都市里的工作与生活提供一个可以安稳落座的地方。</p>
+      </div>
+      <div>
+        <h3>探索</h3>
+        <ul>
+          <li><a href="#spaces">空间与工位</a></li>
+          <li><a href="#benefits">会员权益</a></li>
+          <li><a href="#community">社区活动</a></li>
+          <li><a href="#stories">会员故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">社区通讯</a></li>
+          <li><a href="tel:+862160008888">021-6000-8888</a></li>
+          <li><a href="mailto:hello@wow-wo.com">hello@wow-wo.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站点</h3>
+        <ul>
+          <li><a href="#spaces">上海 · 滨江站</a></li>
+          <li><a href="#spaces">上海 · 白鹭站</a></li>
+          <li><a href="#spaces">杭州 · 运河站</a></li>
+          <li><a href="#spaces">成都 · 玉林站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 wow窝窝 · 保留所有权利</span>
+      <span>沪ICP备 2026008888 号 · 城市共享办公与社区生活方式品牌</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">预约参观 wow窝窝</h3>
+    <p>请在到访前一天告知我们你的姓名、意向站点与到达时间，管家会为你预留工位并准备一杯咖啡。你也可以直接拨打 021-6000-8888 当日预约。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    siteNav.classList.toggle('open', !open);
+    navToggle.setAttribute('aria-label', open ? '打开导航菜单' : '关闭导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav link on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 560);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* space filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var spaceList = document.getElementById('spaceList');
+  var cards = Array.prototype.slice.call(spaceList.querySelectorAll('.space-card'));
+  var spaceCount = document.getElementById('spaceCount');
+  var spaceEmpty = document.getElementById('spaceEmpty');
+  var searchInput = document.getElementById('spaceSearch');
+  var searchBtn = document.getElementById('spaceSearchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    spaceCount.textContent = '共 ' + visible + ' 个空间方案';
+    spaceEmpty.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* likes / save / share */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.textContent = (on ? '♡ ' : '♥ ') + (on ? base : base + 1);
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.classList.toggle('saved', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+      toast(on ? '已取消收藏这条会员故事' : '已收藏，可在个人中心查看');
+    });
+  });
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.article-card');
+      var title = card ? card.querySelector('h3').textContent : 'wow窝窝';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href + '#stories').then(function(){
+          toast('链接已复制，快去分享《' + title + '》');
+        }).catch(function(){
+          toast('请手动复制地址栏链接进行分享');
+        });
+      }else{
+        toast('请手动复制地址栏链接进行分享');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* newsletter */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 your@email.com。';
+      subMsg.style.color = '#ffd0b0';
+      return;
+    }
+    subMsg.textContent = '订阅成功，wow窝窝 的最新站点与活动信息会发送到 ' + email + '。';
+    subMsg.style.color = '#ffe6b3';
+    subForm.reset();
+    toast('已订阅 wow窝窝 社区通讯');
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var openJoin = document.getElementById('openJoin');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  openJoin.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
