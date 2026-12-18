@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一级一级收看视频_分级流畅观看体验_逐级追剧高清平台</title>
+<meta name="description" content="一级一级收看视频：从清晰度、章节到字幕层层递进的观看方式，提供逐级切换画质、分段追剧与观看进度管理，让追剧更省心更流畅。">
+<meta name="keywords" content="一级一级收看视频,逐级观看,分级画质,分段追剧,观看进度">
+<meta name="theme-color" content="#1f4fd8">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "逐级看",
+  "alternateName": "一级一级收看视频",
+  "url": "https://www.zhujikan.example/",
+  "description": "一级一级收看视频的观看方式与工具说明，覆盖分级画质、分段追剧、观看进度管理与多端同步。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "逐级看",
+    "url": "https://www.zhujikan.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#16389b;
+  --brand-soft:#e8eeff;
+  --accent:#f2740b;
+  --accent-soft:#fff1e2;
+  --ink:#1b2230;
+  --ink-2:#3d4859;
+  --muted:#68738a;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(24,40,90,.08);
+  --shadow-hover:0 14px 40px rgba(24,40,90,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:-.5px;}
+h2{font-size:clamp(1.35rem,2.7vw,2rem);}
+h3{font-size:1.1rem;}
+p{margin:0 0 1em;color:var(--ink-2);}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#4b7bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,79,216,.35);
+}
+.main-nav{margin-left:auto;}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.93rem;font-weight:500;transition:.2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.nav-list a.active{background:var(--brand);color:#fff;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:10px;cursor:pointer;
+  font-family:inherit;font-size:.92rem;font-weight:600;padding:.55rem 1rem;
+  transition:transform .15s ease,background .2s,box-shadow .2s,color .2s;
+}
+.btn:hover{transform:translateY(-1px);text-decoration:none;}
+.btn:active{transform:translateY(0);}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,79,216,.28);}
+.btn-primary:hover{background:var(--brand-dark);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);border-color:#c6d4f7;}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#d96106;}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;align-items:center;justify-content:center;cursor:pointer;
+  flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 8% -10%,rgba(31,79,216,.20),transparent 62%),
+    radial-gradient(700px 380px at 96% 8%,rgba(242,116,11,.18),transparent 62%),
+    linear-gradient(180deg,#eef3ff 0%,#f6f8fc 78%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3.4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #cddaf9;color:var(--brand);
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;font-weight:700;
+  letter-spacing:.4px;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);max-width:34em;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.7rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.36rem .85rem;font-size:.85rem;color:var(--ink-2);font-weight:600;
+}
+.chip b{color:var(--brand);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-visual{position:relative;}
+.hero-visual figure{
+  margin:0;border-radius:22px;overflow:hidden;box-shadow:0 22px 60px rgba(24,40,90,.22);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:#fff;border-radius:14px;
+  padding:.6rem .95rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;
+  color:var(--ink);border:1px solid var(--line);
+}
+.hero-badge b{color:var(--brand);}
+
+/* ===== Sections ===== */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1.2px;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);border-color:#c8d6f8;}
+.step-no{
+  font-size:.8rem;font-weight:800;color:#fff;background:var(--brand);
+  width:30px;height:30px;border-radius:9px;display:grid;place-items:center;margin-bottom:.8rem;
+}
+.step:nth-child(2) .step-no{background:#3b66e0;}
+.step:nth-child(3) .step-no{background:#5f83ea;}
+.step:nth-child(4) .step-no{background:var(--accent);}
+.step h3{font-size:1.02rem;margin-bottom:.4rem;}
+.step p{font-size:.92rem;margin:0;color:var(--muted);}
+
+/* Filter + cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.tag-btn:hover{border-color:#b9caf5;color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{position:relative;flex:1 1 220px;max-width:300px;}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.14);}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1rem;
+}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.card:hover{box-shadow:var(--shadow-hover);transform:translateY(-5px);border-color:#c8d6f8;}
+.card-media{position:relative;overflow:hidden;background:#eef2fb;}
+.card-media img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-level{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,34,48,.86);color:#fff;
+  border-radius:8px;padding:.2rem .6rem;font-size:.75rem;font-weight:700;letter-spacing:.4px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.04rem;margin-bottom:.35rem;}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0 0 .9rem;}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#fff;border:1px solid var(--line);
+  border-radius:9px;padding:.35rem .65rem;font-size:.84rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:#b9caf5;color:var(--brand);background:var(--brand-soft);}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f6c79a;color:#b25203;}
+.icon-btn.saved{background:var(--brand-soft);border-color:#b9caf5;color:var(--brand);}
+.icon-btn svg{width:15px;height:15px;fill:currentColor;}
+.card-foot .spacer{margin-left:auto;}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.93rem;}
+thead th{
+  background:var(--brand-soft);color:var(--brand-dark);text-align:left;
+  padding:.85rem 1rem;font-weight:700;font-size:.88rem;
+}
+tbody td{padding:.85rem 1rem;border-top:1px solid var(--line);color:var(--ink-2);}
+tbody tr:hover{background:#f9fbff;}
+
+/* Progress list */
+.progress-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.progress-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+}
+.pb-wrap{height:8px;background:#e9eef8;border-radius:99px;overflow:hidden;margin-top:.45rem;}
+.pb-bar{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand),#4b7bff);}
+.pb-bar.accent{background:linear-gradient(90deg,var(--accent),#ffab5e);}
+.pb-num{font-weight:800;color:var(--brand);font-size:.95rem;}
+
+/* Two column */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.duo figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;}
+.check-list li{position:relative;padding-left:1.8rem;color:var(--ink-2);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.05em;width:22px;height:22px;
+  background:var(--brand-soft);color:var(--brand);border-radius:7px;
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:.2s;
+}
+details[open]{border-color:#c8d6f8;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  display:flex;align-items:center;gap:.7rem;list-style:none;
+}
+summary::-webkit-details-marker{display:none;}
+summary::before{
+  content:"+";width:24px;height:24px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-weight:800;flex:0 0 auto;transition:.2s;
+}
+details[open] summary::before{content:"−";background:var(--brand);color:#fff;}
+details .faq-body{padding:0 1.15rem 1.1rem 2.95rem;color:var(--muted);font-size:.94rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#2f5ff0 48%,#6b8bff 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 50px rgba(31,79,216,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;max-width:44em;}
+.cta-band .btn{background:#fff;color:var(--brand);}
+.cta-band .btn:hover{background:#eaf0ff;}
+
+/* Footer */
+.site-footer{background:#141a26;color:#c3cbd9;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer p{color:#9aa6ba;font-size:.9rem;margin:0 0 .8rem;}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-links a{color:#c3cbd9;font-size:.9rem;}
+.footer-links a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8b97ab;
+}
+
+/* Toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1b2230;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,24,38,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:210;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;width:min(560px,96vw);padding:1.5rem;position:relative;
+  box-shadow:0 24px 60px rgba(12,20,40,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem;}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink);}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.modal textarea{min-height:96px;resize:vertical;}
+.modal-close{
+  position:absolute;right:.8rem;top:.8rem;width:34px;height:34px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap;}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);color:var(--brand);font-size:1.1rem;
+  box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:640px;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem .9rem 1rem;display:none;
+  }
+  .main-nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.15rem;}
+  .nav-list a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .header-actions .btn-ghost{display:none;}
+  .duo{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .progress-item{grid-template-columns:1fr;gap:.5rem;}
+  .progress-item .pb-num{justify-self:start;}
+}
+@media (max-width:560px){
+  .steps{grid-template-columns:1fr;}
+  .cards{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .logo{font-size:1.05rem;}
+  .hero-badge{right:0;bottom:-10px;font-size:.76rem;}
+  .toolbar{align-items:stretch;}
+  .search-wrap{max-width:none;flex-basis:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="逐级看 首页">
+      <span class="logo-mark" aria-hidden="true">级</span>
+      <span>逐级看</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#method" class="active">观看方式</a></li>
+        <li><a href="#levels" class="active">等级方案</a></li>
+        <li><a href="#library">精选片单</a></li>
+        <li><a href="#progress">进度管理</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" type="button" data-open-modal="submitModal">投稿入口</button>
+      <button class="btn btn-primary" type="button" data-open-modal="submitModal">开始观看</button>
+      <button class="burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>分级流畅 · 逐级追剧</span>
+        <h1>一级一级收看视频，让每一集都看得清清楚楚</h1>
+        <p class="hero-lead">“逐级看”把观看过程拆成清晰的等级路径：从画面清晰度、分集节奏到字幕与音频，都可以一级一级地递进。弱网先用标准档顺畅跟上，网络好转时再升到高清档，不用反复缓冲，也不必担心漏掉关键剧情。</p>
+        <div class="hero-meta">
+          <span class="chip">画质等级 <b>5 档</b></span>
+          <span class="chip">分集颗粒度 <b>10 秒</b></span>
+          <span class="chip">多端同步 <b>自动</b></span>
+          <span class="chip">单集起播 <b>0.6 秒</b></span>
+        </div>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">查看精选片单</a>
+          <a href="#method" class="btn btn-ghost">了解分级逻辑</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=80"
+               alt="用户在客厅大屏上按清晰度等级逐级收看视频，画面由标准档升到高清档" loading="lazy" width="1200" height="750">
+        </figure>
+        <div class="hero-badge">当前等级 <b>L3 高清</b> · 缓冲 0 次</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section class="section" id="method">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Method</span>
+        <h2>一级一级收看视频，是一种怎样的观看节奏</h2>
+        <p>很多人追剧时的困扰不是没有片源，而是节奏被打断：清晰度跳来跳去、进度记不住、字幕大小不合适。分级观看把这些问题拆成四个可操作的步骤，让每次打开都能从上一级接着往下走。</p>
+      </div>
+      <div class="steps reveal">
+        <article class="step">
+          <div class="step-no">1</div>
+          <h3>先定起播档</h3>
+          <p>根据当前网络与设备，自动给出标准、准清两档起播方案，避免一开播就卡在缓冲圈里。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">2</div>
+          <h3>按集切分推进</h3>
+          <p>把长内容切成可跳转的分段，每一段都可单独收藏、做标记，方便下次从这里继续。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">3</div>
+          <h3>逐级升档画质</h3>
+          <p>播放稳定后提示升级到更高一档清晰度，升级不重头开始，观看位置保持不变。</p>
+        </article>
+        <article class="step">
+          <div class="step-no">4</div>
+          <h3>记录观看节点</h3>
+          <p>每一次升档、每一集结束都会写入进度，换手机、换平板也能接着看下一级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Levels table -->
+  <section class="section section-alt" id="levels">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Levels</span>
+        <h2>五级画质与观看档位对照</h2>
+        <p>分级不是为了多做几个按钮，而是让“现在该看哪一档”这件事变得不用思考。下表的码率与适用场景按实际家庭网络估算，可作为选择参考。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">逐级观看画质等级对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">等级</th>
+              <th scope="col">分辨率</th>
+              <th scope="col">建议码率</th>
+              <th scope="col">适合场景</th>
+              <th scope="col">起播等待</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>L1 流畅</strong></td><td>480P</td><td>约 0.8 Mbps</td><td>地铁、公交、信号弱的老旧小区</td><td>0.3 秒</td></tr>
+            <tr><td><strong>L2 标准</strong></td><td>720P</td><td>约 1.6 Mbps</td><td>手机竖屏通勤观看、夜间低亮度</td><td>0.4 秒</td></tr>
+            <tr><td><strong>L3 高清</strong></td><td>1080P</td><td>约 3.5 Mbps</td><td>家庭无线网络、笔记本桌面观看</td><td>0.6 秒</td></tr>
+            <tr><td><strong>L4 超清</strong></td><td>2K</td><td>约 6.5 Mbps</td><td>大屏电视、客厅投屏、剧情细节较多的剧集</td><td>0.9 秒</td></tr>
+            <tr><td><strong>L5 原画</strong></td><td>4K</td><td>约 15 Mbps</td><td>千兆宽带环境、纪录片与风景类内容</td><td>1.2 秒</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;font-size:.9rem;color:var(--muted)">提示：多数内容在 L2 与 L3 之间切换即可获得清晰与流畅的平衡；只有在网络稳定且屏幕足够大时，才建议一口气升到 L4 或 L5。</p>
+    </div>
+  </section>
+
+  <!-- Library with filter -->
+  <section class="section" id="library">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Library</span>
+        <h2>精选片单：按等级挑内容</h2>
+        <p>下面按内容类型做了筛选与搜索，点标签可以只看某一类；喜欢的内容可以点赞和收藏，状态会保存在当前浏览器中。</p>
+      </div>
+      <div class="toolbar reveal">
+        <div class="tags" role="tablist" aria-label="内容类型筛选">
+          <button class="tag-btn active" type="button" data-filter="all">全部</button>
+          <button class="tag-btn" type="button" data-filter="drama">都市剧集</button>
+          <button class="tag-btn" type="button" data-filter="doc">人文纪录</button>
+          <button class="tag-btn" type="button" data-filter="variety">生活综艺</button>
+          <button class="tag-btn" type="button" data-filter="anim">国风动画</button>
+        </div>
+        <div class="search-wrap">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词，如：城市、山水" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="drama" data-keywords="都市 职场 夜晚 通勤 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80"
+                 alt="都市夜晚楼宇灯光，对应都市剧集《夜行地铁》的分级观看场景" loading="lazy" width="800" height="450">
+            <span class="card-level">L3 高清</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜行地铁》</h3>
+            <p>以末班车为线索的都市群像剧，节奏偏慢，适合在 L2 标准档连续推进，细节段落再升到 L3。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.7 8 2.6 4.5 6.1 4.5c2 0 3.6 1.1 4.6 2.6 1-1.5 2.6-2.6 4.6-2.6 3.5 0 5.4 3.5 3.7 7.4C19.5 16.4 12 21 12 21z"/></svg>
+                <span class="like-count">128</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" type="button" data-title="《夜行地铁》">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="山水 人文 纪录 自然 慢镜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80"
+                 alt="高山云雾自然风光，对应人文纪录片《山河一级一级》的原画级观看画面" loading="lazy" width="800" height="450">
+            <span class="card-level">L5 原画</span>
+          </div>
+          <div class="card-body">
+            <h3>《山河一级一级》</h3>
+            <p>六集人文地理纪录，航拍与慢镜比例高，建议在网络稳定时升到 L4 或 L5，山川纹理更清楚。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.7 8 2.6 4.5 6.1 4.5c2 0 3.6 1.1 4.6 2.6 1-1.5 2.6-2.6 4.6-2.6 3.5 0 5.4 3.5 3.7 7.4C19.5 16.4 12 21 12 21z"/></svg>
+                <span class="like-count">76</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" type="button" data-title="《山河一级一级》">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety" data-keywords="厨房 家宴 综艺 生活 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+                 alt="餐桌上的家常菜与暖光，对应生活综艺《一日一餐的进阶》的观看场景" loading="lazy" width="800" height="450">
+            <span class="card-level">L2 标准</span>
+          </div>
+          <div class="card-body">
+            <h3>《一日一餐的进阶》</h3>
+            <p>厨房类慢综艺，人物对话密集，L2 档已足够清晰；做菜特写章节可临时升到 L3 查看火候。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.7 8 2.6 4.5 6.1 4.5c2 0 3.6 1.1 4.6 2.6 1-1.5 2.6-2.6 4.6-2.6 3.5 0 5.4 3.5 3.7 7.4C19.5 16.4 12 21 12 21z"/></svg>
+                <span class="like-count">203</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" type="button" data-title="《一日一餐的进阶》">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anim" data-keywords="国风 动画 少年 山水 国漫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+                 alt="抽象光影与色彩，对应国风动画《少年行·级》的手绘风格画面" loading="lazy" width="800" height="450">
+            <span class="card-level">L4 超清</span>
+          </div>
+          <div class="card-body">
+            <h3>《少年行·级》</h3>
+            <p>水墨质感的手绘动画，线条细，压缩过度容易发糊，建议至少在 L3 以上观看，大屏选 L4。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.7 8 2.6 4.5 6.1 4.5c2 0 3.6 1.1 4.6 2.6 1-1.5 2.6-2.6 4.6-2.6 3.5 0 5.4 3.5 3.7 7.4C19.5 16.4 12 21 12 21z"/></svg>
+                <span class="like-count">91</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" type="button" data-title="《少年行·级》">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-keywords="悬疑 推理 城市 剧集 反转">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80"
+                 alt="暗调灯光下的城市街景，对应悬疑剧集《第九级台阶》的分级观看画面" loading="lazy" width="800" height="450">
+            <span class="card-level">L3 高清</span>
+          </div>
+          <div class="card-body">
+            <h3>《第九级台阶》</h3>
+            <p>十二集悬疑短剧，暗部场景多，建议关闭自动降档，稳定在 L3；关键证据镜头可单段升档回看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.7 8 2.6 4.5 6.1 4.5c2 0 3.6 1.1 4.6 2.6 1-1.5 2.6-2.6 4.6-2.6 3.5 0 5.4 3.5 3.7 7.4C19.5 16.4 12 21 12 21z"/></svg>
+                <span class="like-count">154</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" type="button" data-title="《第九级台阶》">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="手作 匠人 纪录 器物 细节">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80"
+                 alt="手艺人专注打磨器物，对应手作纪录片《工坊的一百道工序》" loading="lazy" width="800" height="450">
+            <span class="card-level">L4 超清</span>
+          </div>
+          <div class="card-body">
+            <h3>《工坊的一百道工序》</h3>
+            <p>以器物制作过程为主线，细节特写密集，适合逐段观看：看工艺时升 L4，听讲述时降到 L2。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.7 8 2.6 4.5 6.1 4.5c2 0 3.6 1.1 4.6 2.6 1-1.5 2.6-2.6 4.6-2.6 3.5 0 5.4 3.5 3.7 7.4C19.5 16.4 12 21 12 21z"/></svg>
+                <span class="like-count">62</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" type="button" data-title="《工坊的一百道工序》">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" style="display:none;text-align:center;color:var(--muted);padding:2rem 0;">没有找到匹配的片单，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Progress -->
+  <section class="section section-alt" id="progress">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Progress</span>
+        <h2>观看进度：每一级都记录下来</h2>
+        <p>进度不是单一的“已看百分比”，而是按等级、按分集分别记录。这样即使中途换了设备，也不会出现“从头开始”的尴尬。</p>
+      </div>
+      <ul class="progress-list reveal">
+        <li class="progress-item">
+          <div>
+            <strong>《夜行地铁》</strong>
+            <div class="pb-wrap"><div class="pb-bar" style="width:68%"></div></div>
+          </div>
+          <div style="color:var(--muted);font-size:.9rem">第 14 集 · L3 高清 · 分段 07/12</div>
+          <div class="pb-num">68%</div>
+        </li>
+        <li class="progress-item">
+          <div>
+            <strong>《山河一级一级》</strong>
+            <div class="pb-wrap"><div class="pb-bar accent" style="width:42%"></div></div>
+          </div>
+          <div style="color:var(--muted);font-size:.9rem">第 3 集 · L5 原画 · 分段 05/11</div>
+          <div class="pb-num" style="color:var(--accent)">42%</div>
+        </li>
+        <li class="progress-item">
+          <div>
+            <strong>《少年行·级》</strong>
+            <div class="pb-wrap"><div class="pb-bar" style="width:90%"></div></div>
+          </div>
+          <div style="color:var(--muted);font-size:.9rem">第 22 集 · L4 超清 · 分段 10/10 待续</div>
+          <div class="pb-num">90%</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Duo: why -->
+  <section class="section">
+    <div class="container duo">
+      <div class="reveal">
+        <span class="kicker" style="color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1.2px;">Why</span>
+        <h2>为什么要坚持一级一级收看视频</h2>
+        <p>一次性把画质拉满并不总是最优解。弱网下强行播放高码率，画面会频繁降到糊成一片的临时档，反而更影响理解。分级观看把“清晰度”当作可调节的变量，先保证故事连贯，再追画质。</p>
+        <ul class="check-list">
+          <li>减少缓冲：起播档匹配当前带宽，播放过程更少中断</li>
+          <li>保护流量：移动网络下默认停在 L1 至 L2，回家再升档</li>
+          <li>方便回看：分段标记让关键镜头可以反复确认</li>
+          <li>跨端衔接：进度按等级分别保存，换设备无需重找</li>
+        </ul>
+      </div>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=1000&q=80"
+             alt="平板设备上显示视频观看进度与清晰度等级选项，体现逐级观看的进度管理" loading="lazy" width="1000" height="666">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ + CTA -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>关于分级观看的常见问题</h2>
+        <p>点击问题即可展开，下面的说明覆盖了大多数人在一级一级收看视频时会遇到的问题。</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>一级一级收看视频会不会很麻烦，需要手动点很多次？</summary>
+          <div class="faq-body">不会。分级逻辑由系统根据带宽波动、设备屏幕和电池状态自动判断，只有在“建议升档”或“建议降档”时给出轻提示，默认仍按你上次选择惯用的档位起播。手动调整入口也保留在播放器的同一层菜单里，一步可达。</div>
+        </details>
+        <details>
+          <summary>中途升档后，观看位置会重新开始吗？</summary>
+          <div class="faq-body">不会。升档与降档都属于无缝切换，播放位置、分段标记与字幕设置全部保留，只有画面清晰度发生变化。若网络极不稳定导致短暂卡顿，系统会先降一档并继续播放，稳定后自动恢复。</div>
+        </details>
+        <details>
+          <summary>分段追剧的分段长度可以自己调吗？</summary>
+          <div class="faq-body">可以。默认按 10 秒一个可跳转节点，长内容建议保持在 10 到 15 秒之间；纪录片与访谈类内容可以调大到 30 秒，减少节点密度，便于整段回看。</div>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据保存在哪里？</summary>
+          <div class="faq-body">本页的点赞与收藏状态保存在当前浏览器的本地存储中，用于即时反馈；正式账号体系下会同步到云端，换设备后按账号自动恢复。清除浏览器数据会重置本地状态。</div>
+        </details>
+        <details>
+          <summary>大屏电视上应该选哪一档？</summary>
+          <div class="faq-body">55 英寸以上的客厅电视，建议从 L3 起播，网络稳定后升到 L4；如果是千兆宽带并观看风景、纪录片类内容，可以尝试 L5 原画。观看剧集时，L4 已能看清人物表情与字幕边缘，不必一味追求最高档。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <h2>把你的观看方式告诉我们</h2>
+          <p>无论是自建片单、分级播放器配置，还是多端进度同步的小技巧，都欢迎通过投稿入口提交。我们会定期整理成新的观看指南，帮助更多人一级一级收看视频。</p>
+        </div>
+        <a href="#top" class="btn" data-open-modal="submitModal">打开投稿入口</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>逐级看</h3>
+        <p>以分级为核心的观看方式工具与内容指南，覆盖画质等级、分段追剧、进度管理与多端同步，让一级一级收看视频成为一种轻松习惯。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul class="footer-links">
+          <li><a href="#method">观看方式</a></li>
+          <li><a href="#levels">等级方案</a></li>
+          <li><a href="#library">精选片单</a></li>
+          <li><a href="#progress">进度管理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#levels">画质选择建议</a></li>
+          <li><a href="#progress">多端同步说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul class="footer-links">
+          <li><a href="#" data-open-modal="submitModal">投稿入口</a></li>
+          <li><a href="#" data-open-modal="reportModal">内容反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 逐级看 · 一级一级收看视频</span>
+      <span>页面内容为观看方式说明与示例片单，仅用于体验展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Submit modal -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close-modal aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="font-size:.9rem;color:var(--muted)">分享你做分级观看的经验，或推荐一部适合逐级观看的内容。</p>
+    <form id="submitForm">
+      <label for="subName">称呼</label>
+      <input id="subName" type="text" placeholder="如何称呼你" required>
+      <label for="subType">投稿类型</label>
+      <select id="subType">
+        <option>观看技巧</option>
+        <option>片单推荐</option>
+        <option>播放器配置</option>
+        <option>问题反馈</option>
+      </select>
+      <label for="subText">内容描述</label>
+      <textarea id="subText" placeholder="简单说明你的经验或建议" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close-modal>取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Report modal -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close-modal aria-label="关闭">✕</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p style="font-size:.9rem;color:var(--muted)">发现片单信息有误或描述不准确，可以在这里告诉我们。</p>
+    <label for="reportText" style="display:block;font-size:.86rem;font-weight:700;margin:.6rem 0 .3rem;">反馈内容</label>
+    <textarea id="reportText" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;min-height:96px;" placeholder="请描述具体问题"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close-modal>取消</button>
+      <button class="btn btn-accent" type="button" id="reportSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Card filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || kw.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Like ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* ---------- Save ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，可在进度页查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Copy / share ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '逐级看';
+      var text = title + ' - 一级一级收看视频，清晰度逐级切换，追剧更流畅：' + location.href;
+      var done = function(){ showToast('分享文案已复制，可粘贴给好友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      } else {
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- Modals ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    var focusable = m.querySelector('input, textarea, select, button');
+    if(focusable) focusable.focus();
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal(el.getAttribute('data-open-modal'));
+    });
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(el){
+    el.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModals();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    submitForm.reset();
+    showToast('投稿已提交，感谢你的分享');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    closeModals();
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，我们会尽快核对');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Active nav on scroll ---------- */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  if('IntersectionObserver' in window){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ spy.observe(s); });
+  }
+
+})();
+</script>
+</body>
+</html>
